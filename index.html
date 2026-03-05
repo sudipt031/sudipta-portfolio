@@ -1,0 +1,235 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Sudipta Patra — Developer Portfolio</title>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=DM+Serif+Display:ital@0;1&family=DM+Mono:wght@300;400;500&display=swap" rel="stylesheet"/>
+  <link rel="stylesheet" href="style.css"/>
+</head>
+<body>
+
+  <div class="cursor" id="cursor"></div>
+  <div class="cursor-ring" id="cursorRing"></div>
+
+  <nav>
+    <div class="nav-logo">SP.</div>
+    <button class="hamburger" id="hamburger" aria-label="Menu">
+      <span></span>
+      <span></span>
+      <span></span>
+    </button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#about">About</a></li>
+      <li><a href="#skills">Skills</a></li>
+      <li><a href="#projects">Projects</a></li>
+      <li><a href="#contact" class="nav-cta">Hire Me</a></li>
+    </ul>
+  </nav>
+
+  <section id="hero">
+    <div class="hero-bg-text">DEVELOPER</div>
+    <p class="hero-tag">✦ 3rd Year Student — Swami Vivekananda University</p>
+    <h1 class="hero-name">Sudipta<br/><em>Patra</em></h1>
+    <p class="hero-desc">
+      Full-stack developer in the making. 3rd year Computer Science student at
+      Swami Vivekananda University, building real-world projects and turning ideas
+      into clean, functional web experiences.
+    </p>
+    <div class="hero-actions">
+      <a href="#projects" class="btn-primary">View My Work</a>
+      <a href="#contact" class="btn-ghost">Get in Touch</a>
+    </div>
+    <div class="hero-scroll">
+      <div class="scroll-line"></div>
+      <span>Scroll</span>
+    </div>
+  </section>
+
+  <section id="about">
+    <p class="section-label reveal">About</p>
+    <h2 class="section-title reveal">Crafting <em>digital experiences</em><br/>that actually work</h2>
+    <div class="about-grid">
+      <div class="about-text reveal">
+        <p>
+          Hi, I'm Sudipta — a <strong>3rd year Computer Science student</strong> at
+          Swami Vivekananda University, West Bengal. I'm passionate about building
+          web applications that are fast, accessible, and visually compelling.
+        </p>
+        <p>
+          I'm deepening my skills in <strong>full-stack development</strong>,
+          working across JavaScript, Node.js, and database design while applying
+          what I learn to real projects and open source contributions.
+        </p>
+        <p>
+          Outside of coding, I enjoy exploring new technologies, joining hackathons,
+          and collaborating with fellow developers on interesting problems.
+        </p>
+      </div>
+      <div class="about-stats reveal">
+        <div class="stat-card">
+          <div class="stat-num">3+</div>
+          <div class="stat-label">Projects Built</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">3rd</div>
+          <div class="stat-label">Year at SVU</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">5+</div>
+          <div class="stat-label">Technologies</div>
+        </div>
+        <div class="stat-card">
+          <div class="stat-num">∞</div>
+          <div class="stat-label">Curiosity</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section id="skills">
+    <p class="section-label reveal">Expertise</p>
+    <h2 class="section-title reveal">What I <em>build</em> &amp; how</h2>
+    <div class="skills-grid">
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">⚡</div>
+        <h3>Frontend Development</h3>
+        <p>Building clean, accessible interfaces with modern tooling.
+           Focused on responsive design and pixel-perfect execution.</p>
+        <div class="skill-tags">
+          <span class="tag">HTML</span>
+          <span class="tag">CSS</span>
+          <span class="tag">JavaScript</span>
+          <span class="tag">React</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🔧</div>
+        <h3>Backend Engineering</h3>
+        <p>Building real-time servers and scalable APIs. Comfortable with
+           client-server architecture and WebSocket communication.</p>
+        <div class="skill-tags">
+          <span class="tag">Node.js</span>
+          <span class="tag">Express</span>
+          <span class="tag">WebSockets</span>
+          <span class="tag">REST API</span>
+        </div>
+      </div>
+
+      <div class="skill-card reveal">
+        <div class="skill-icon">🚀</div>
+        <h3>Deployment & Tools</h3>
+        <p>Deploying live projects on Vercel and GitHub Pages. Using Git
+           for version control and collaborative workflows.</p>
+        <div class="skill-tags">
+          <span class="tag">Git</span>
+          <span class="tag">GitHub</span>
+          <span class="tag">Vercel</span>
+          <span class="tag">GitHub Pages</span>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="projects">
+    <p class="section-label reveal">Work</p>
+    <h2 class="section-title reveal">My real <em>projects</em></h2>
+    <div class="projects-grid">
+
+      <div class="project-card featured reveal">
+        <div class="project-thumb p1">
+          <div class="project-thumb-inner">💬</div>
+        </div>
+        <div class="project-body">
+          <p class="project-num">01 — Featured</p>
+          <h3>Real-Time Chat App</h3>
+          <p>A full-stack real-time chat application built with a dedicated
+             client and server architecture. Users can send and receive messages
+             instantly using WebSocket technology. Deployed live on Vercel.</p>
+          <div class="skill-tags" style="margin-bottom:1.5rem">
+            <span class="tag">JavaScript</span>
+            <span class="tag">HTML</span>
+            <span class="tag">WebSockets</span>
+            <span class="tag">Node.js</span>
+            <span class="tag">Vercel</span>
+          </div>
+          <div class="project-links">
+            <a href="https://real-time-chat-app-zeta-lilac.vercel.app/" target="_blank" class="project-link">🌐 Live Demo →</a>
+            <a href="https://github.com/sudipt031/real-time-chat-app" target="_blank" class="project-link">⚡ GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb p2">
+          <div class="project-thumb-inner">🧠</div>
+        </div>
+        <div class="project-body">
+          <p class="project-num">02</p>
+          <h3>Quiz Website</h3>
+          <p>A fun and interactive quiz website focused on basic tech questions.
+             Built with pure HTML, CSS and JavaScript with instant score
+             feedback for users.</p>
+          <div class="skill-tags" style="margin-bottom:1.5rem">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">GitHub Pages</span>
+          </div>
+          <div class="project-links">
+            <a href="https://sudipt031.github.io/quiz-website/" target="_blank" class="project-link">🌐 Live Demo →</a>
+            <a href="https://github.com/sudipt031/quiz-website" target="_blank" class="project-link">⚡ GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+      <div class="project-card reveal">
+        <div class="project-thumb p3">
+          <div class="project-thumb-inner">📚</div>
+        </div>
+        <div class="project-body">
+          <p class="project-num">03</p>
+          <h3>LearnFlow — eLearning Platform</h3>
+          <p>A multi-page eLearning platform built with HTML, CSS and JavaScript.
+             Features dedicated pages for courses and lessons with a structured
+             layout designed for online learners.</p>
+          <div class="skill-tags" style="margin-bottom:1.5rem">
+            <span class="tag">HTML</span>
+            <span class="tag">CSS</span>
+            <span class="tag">JavaScript</span>
+            <span class="tag">GitHub Pages</span>
+          </div>
+          <div class="project-links">
+            <a href="https://sudipt031.github.io/learnflow-elearning/" target="_blank" class="project-link">🌐 Live Demo →</a>
+            <a href="https://github.com/sudipt031/learnflow-elearning" target="_blank" class="project-link">⚡ GitHub →</a>
+          </div>
+        </div>
+      </div>
+
+    </div>
+  </section>
+
+  <section id="contact">
+    <p class="section-label reveal" style="justify-content:center">Let's talk</p>
+    <h2 class="contact-headline reveal">Ready to build<br/><em>something great?</em></h2>
+    <p class="contact-sub reveal">Open to internships, freelance projects, and interesting collaborations.</p>
+    <div class="contact-links reveal">
+      <a href="mailto:sudiptopatra80@gmail.com" class="contact-link">📧 sudiptopatra80@gmail.com</a>
+      <a href="https://github.com/sudipt031" target="_blank" class="contact-link">⚡ GitHub</a>
+      <a href="https://linkedin.com" target="_blank" class="contact-link">💼 LinkedIn</a>
+      <a href="resume.pdf" target="_blank" class="contact-link">📄 Resume</a>
+    </div>
+  </section>
+
+  <footer>
+    <div class="footer-logo">SP.</div>
+    <p>© 2026 Sudipta Patra — Swami Vivekananda University</p>
+    <p>West Bengal, India</p>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
